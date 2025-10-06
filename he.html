@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>月饼盲盒</title>
+    <style>
+        body{
+            background-color: rgb(250, 215, 237);
+        }
+        .biaoti{
+            width: 100%;
+            height: 10%;
+        }
+        .yuyan{
+            color: #ffffff;
+            font-size: x-large;
+            text-align: center;
+        }
+        .img-scroll-container {
+            width: 100%;
+            overflow-y: 100%;
+            white-space: nowrap; 
+            padding: 0.5%;
+        }
+        .img-scroll-container::-webkit-scrollbar { display: none; }
+        .img-scroll-container { -ms-overflow-style: none; scrollbar-width: none; }
+        .scroll-img {
+            width: 23%;
+            height: 23%;
+            margin: 1%;
+            cursor: pointer;
+            border-radius: 5%;
+            transition: transform 0.3s;
+        }
+        .scroll-img:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <img src="./images/manghe.jpg" alt="" srcset="" class="biaoti">
+    <div class="yuyan">快来选择你心目中的月饼吧!</div>
+    <div class="img-scroll-container">
+        <a href="he1.html" target="_blank">
+            <img src="./images/he1.jpg" alt="" class="scroll-img">
+        </a >
+        <a href="he2.html" target="_blank">
+            <img src="./images/he2.jpg" alt="" class="scroll-img">
+        </a >
+        <a href="he3.html" target="_blank">
+            <img src="./images/he3.jpg" alt="" class="scroll-img">
+        </a >
+        <a href="he4.html" target="_blank">
+            <img src="./images/he4.jpg" alt="" class="scroll-img">
+        </a >
+    </div>
+</body>
+</body>
+</body>
+</html>
